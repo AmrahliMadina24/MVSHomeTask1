@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVSHomeTask2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6843a62d52bcba84996ce4959bb8b2079a7aa8d9")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVSHomeTask2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVSHomeTask2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
